@@ -17,5 +17,7 @@ Made for Hack Club Advent 2026
 <img width="697" height="455" alt="Screenshot 2026-12-26 at 12 15 06 PM" src="https://github.com/user-attachments/assets/7ef71c95-9f5e-4082-806c-a475d3dec144" />
 
 
+## Rough BOM cost estimate (JLCPCB)
+<img width="1392" height="757" alt="bom" src="https://github.com/user-attachments/assets/0c185065-3c15-4438-8e2c-e6c539eb1f16" />
 
 
